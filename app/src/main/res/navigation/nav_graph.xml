@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/listFragment">
+
+    <fragment
+        android:id="@+id/listFragment"
+        android:name="com.example.pokedex.ui.screens.ListFragment"
+        android:label="Покедекс" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.pokedex.ui.screens.DetailFragment"
+        android:label="Карточка покемона">
+
+        <argument
+            android:name="pokemon"
+            app:argType="string" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/favoriteFragment"
+        android:name="com.example.pokedex.ui.screens.FavoriteFragment"
+        android:label="Избранное" />
+
+</navigation>
